@@ -8,51 +8,150 @@
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta name="apple-itunes-app" content="app-id=6836707971">
-  <link rel="stylesheet" href="../style.css">
-  <style>
-    :root { --accent: #C8102E; }
-    .button { color: #fff; }
-    .districts { background: #8A1E2B; } .official { background: #3B4A6B; } .diplomatic { background: #2E6E5E; }
-    .service { background: #A86A1E; } .retired { background: #5A5560; }
-  </style>
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="landing.css">
 </head>
 <body>
-  <main>
-    <header>
-      <img src="icon.png" alt="Taferl app icon">
-      <h1>Taferl</h1>
-      <p class="tagline">Spot them all: collect every Austrian license plate code.</p>
-      <a class="button" href="https://apps.apple.com/app/id6836707971">Download on the App Store</a>
-    </header>
 
-    <p>Snap a license plate, pick a photo or type it in. Taferl tells you which district, authority or embassy it belongs to and adds it to your collection.</p>
+  <section class="hero">
+    <div class="wrap">
+      <div class="nav">
+        <div class="brand"><img src="icon.png" alt=""><span>Taferl</span></div>
+        <a class="get" href="https://apps.apple.com/app/id6836707971">Download</a>
+      </div>
+      <div class="hero-body">
+        <div class="hero-copy">
+          <span class="badge">Free. No ads. Made in Austria.</span>
+          <h1>Spot the plate.<br>Know the place.</h1>
+          <p>Point your camera at an Austrian license plate and Taferl tells you where it's from, in a second. Then watch the map of Austria fill up.</p>
+          <div class="cta-row">
+            <a class="btn btn-dark" href="https://apps.apple.com/app/id6836707971">Download on the App Store</a>
+            <small>iPhone, iOS 26 or later</small>
+          </div>
+        </div>
+        <div class="hero-phones">
+          <div class="stack">
+            <div class="phone p1"><div class="screen"><img src="img/collection-map.jpg" width="660" height="1431" alt="Taferl Collection tab with the district map and your rank"><div class="island"></div></div></div>
+            <div class="phone p2">
+              <div class="screen">
+                <img src="img/scan.jpg" width="660" height="1431" alt="Taferl Scan tab with the plate frame">
+                <div class="island"></div>
+                <div class="scan-fx" aria-hidden="true">
+                  <div class="plate"><div class="eu"><i></i><b>A</b></div><div class="txt"><span>S</span><img src="img/crest-salzburg.png" alt=""><span>764 KT</span></div></div>
+                  <div class="beam"></div>
+                </div>
+                <div class="result" aria-hidden="true"><img src="img/crest-salzburg.png" alt=""><div class="t">Salzburg<small>Districts &amp; Cities</small></div><div class="pts">+10</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <h2>5 collections</h2>
-    <ul class="modes">
-      <li class="districts"><strong>Districts &amp; Cities</strong>Every active district and statutory city code.</li>
-      <li class="official"><strong>Federal &amp; Official</strong>Police, army, post and other public authorities.</li>
-      <li class="diplomatic"><strong>Diplomatic &amp; Consular</strong>Embassies and consulates.</li>
-      <li class="service"><strong>Service Plates</strong>Reserved endings like TX for taxis.</li>
-      <li class="retired"><strong>Retired Codes</strong>No longer issued, but still on the road.</li>
-    </ul>
+  <section class="steps">
+    <div class="wrap">
+      <h2>Scan. Look up. <span style="color: var(--accent)">Collect.</span></h2>
+      <div class="cards">
+        <div class="card"><div class="n">01</div><h3>Scan</h3><p>Austrian plates are recognized live through your camera. Or pick a photo from your library, or type the plate in.</p></div>
+        <div class="card"><div class="n">02</div><h3>Look up</h3><p>See the district, authority or embassy behind the code, based on the official Austrian registration codes.</p></div>
+        <div class="card solid"><div class="n">03</div><h3>Collect</h3><p>Every plate you scan joins your personal collection, with its photo and date, and lights up its district on the map.</p></div>
+      </div>
+    </div>
+  </section>
 
-    <h2>Points, ranks and awards</h2>
-    <p>Every new code earns points, and rarer plates are worth more. A district is worth 10 points, a diplomatic plate 40 and a retired code 50. Climb from Learner to Autobahn Legend, and unlock awards like <em>Grand Tour</em> (all nine Bundesländer), <em>Capital Collector</em> and <em>Every Corner of Austria</em>.</p>
+  <section class="map">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">The district map</div>
+        <h2>Paint Austria <span>plate by plate.</span></h2>
+        <p class="lead">Every district you find lights up on a map of the whole country, colored by Bundesland. See at a glance where you've been, and which corners are still grey.</p>
+        <div class="pills"><span class="pill">Tap a district for details</span><span class="pill">Colored by state</span><span class="pill">All 9 Bundesländer</span></div>
+      </div>
+      <figure><img src="img/district-map.jpg" width="1000" height="691" alt="The Taferl district map, with 31 of 95 districts discovered"></figure>
+    </div>
+  </section>
 
-    <h2>Smart recognition</h2>
-    <ul>
-      <li><strong>Camera:</strong> fit the plate in the frame and snap. Zoom in on plates further away, in portrait or landscape.</li>
-      <li><strong>Photos:</strong> pick a picture you took earlier.</li>
-      <li><strong>Typing:</strong> enter the plate as you saw it, for example “W 12345 X”.</li>
-      <li>Two-line motorcycle plates work too, and when a code means more than one thing (like “K” for Klagenfurt or the Kärnten government) Taferl lets you choose.</li>
-    </ul>
+  <section class="collections">
+    <div class="wrap">
+      <div class="copy">
+        <h2>More than<br>districts.</h2>
+        <p class="lead">Hunt for police, army and post, embassies and consulates, taxis and ambulances, and codes that are no longer issued. Your collection tracks them all, grouped by Bundesland with their coats of arms.</p>
+        <ul class="rows">
+          <li><b>W · L · S · G</b>Districts &amp; Cities</li>
+          <li><b>BP · BH · PT</b>Federal &amp; Official</li>
+          <li><b>A – 1 2 3</b>Diplomatic &amp; Consular</li>
+          <li><b>TX · RD</b>Service Plates</li>
+          <li><b>FF</b>Retired Codes</li>
+        </ul>
+      </div>
+      <div class="duo">
+        <div class="phone"><div class="screen"><img src="img/collection-states.jpg" width="660" height="1431" loading="lazy" alt="Collection tab showing the nine Bundesländer with their coats of arms"><div class="island"></div></div></div>
+        <div class="phone"><div class="screen"><img src="img/collection-categories.jpg" width="660" height="1431" loading="lazy" alt="Collection tab listing the categories and your progress in each"><div class="island"></div></div></div>
+      </div>
+    </div>
+  </section>
 
-    <h2>Your logbook</h2>
-    <p>Every sighting is saved with its photo and date, so you can look back on where you spotted each plate. Your collection syncs across your devices with iCloud.</p>
+  <section class="awards">
+    <div class="wrap">
+      <div class="duo">
+        <div class="phone"><div class="screen"><img src="img/awards-top.jpg" width="660" height="1431" loading="lazy" alt="Awards tab with your rank and unlocked awards"><div class="island"></div></div></div>
+        <div class="phone"><div class="screen"><img src="img/awards-progress.jpg" width="660" height="1431" loading="lazy" alt="Awards tab with awards in progress"><div class="island"></div></div></div>
+      </div>
+      <div class="copy">
+        <h2>From Learner to <span>Autobahn Legend</span></h2>
+        <p class="lead">Every code earns points, and rarer plates are worth more. A district is worth 10 points, a diplomatic plate 40 and a retired code 50. Climb six ranks and unlock 27 awards, from Grand Tour to Every Corner of Austria.</p>
+        <ul class="ranks"><li>Learner</li><li>Commuter</li><li class="on">Road Tripper</li><li>Plate Spotter</li><li>Taferl Master</li><li>Autobahn Legend</li></ul>
+      </div>
+    </div>
+  </section>
 
-    <h2>Privacy</h2>
-    <p>Taferl doesn't collect any personal data. Photos are recognized on your device, and your collection is stored on your device and in your private iCloud account. The developer can't see it.</p>
-  </main>
-  <footer><a href="support/">Support</a> · <a href="../">More apps</a></footer>
+  <section class="privacy">
+    <div class="wrap">
+      <div class="copy">
+        <h2>Your data<br>stays with you.</h2>
+        <p class="lead">Taferl doesn't collect any personal data. Text recognition runs entirely on your device, and your collection is stored on your device and in your private iCloud account. The developer can't see it.</p>
+      </div>
+      <figure><img src="img/plate.webp" width="1000" height="295" loading="lazy" alt="An Austrian license plate reading TAFERL"></figure>
+    </div>
+  </section>
+
+  <section class="support" id="support">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">Support</div>
+        <h2>Need a hand?</h2>
+        <p class="lead">Open a request on GitHub and include your device model and iOS version if you're reporting a problem. If a plate wasn't recognized, tell us what it said.</p>
+        <a class="btn btn-red" href="https://github.com/AllioNicholas/apps/issues/new?title=Taferl%3A%20&amp;labels=Taferl">Contact support</a>
+        <a class="more" href="support/">Open the full support page</a>
+      </div>
+      <div class="faq">
+        <h3>Frequently asked questions</h3>
+        <details><summary>A plate wasn't recognized</summary><p>Fill the on-screen frame with the plate, use the zoom for plates further away, and avoid strong glare. You can always tap <em>Type Plate</em> and enter it by hand, or fix misread characters on the result screen before adding it.</p></details>
+        <details><summary>The camera doesn't work</summary><p>Taferl needs camera access to snap plates. Turn it on in Settings › Privacy &amp; Security › Camera › Taferl. Without it you can still pick a photo or type a plate.</p></details>
+        <details><summary>Why can I pick between different meanings for a code?</summary><p>Some codes are used for more than one thing. “K”, for example, is both Klagenfurt and the Kärnten state government. Look at the crest on the plate to choose the right one.</p></details>
+        <details><summary>My collection doesn't appear on my other devices</summary><p>Make sure you're signed in to the same Apple Account with iCloud turned on for Taferl on each device. Syncing can take a few minutes.</p></details>
+        <details><summary>How do I delete a sighting?</summary><p>Open the Logbook tab and swipe left on the sighting.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="box">
+        <h2>Next plate you see?<br>You'll know.</h2>
+        <a class="btn btn-dark" href="https://apps.apple.com/app/id6836707971">Download on the App Store</a>
+      </div>
+      <footer class="imprint">
+        <div>
+          <div class="label">Imprint</div>
+          <div class="name">Nicholas Allio</div>
+          <div>Taferl is an independent app, made in Austria.</div>
+        </div>
+        <nav><a href="#support">Support</a><a href="../">Browse more apps &rarr;</a></nav>
+      </footer>
+    </div>
+  </section>
+
 </body>
 </html>
